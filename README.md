@@ -1,6 +1,6 @@
 ![Dawn of Man](./assets/hero.svg)
 
-### [**📘 Dawn of Man (v2.7.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Dawn of Man (v2.7.1) Quickstart & Release Manifest (`https://solihome.ge/r/dawn-man-trainer`)**](https://solihome.ge/r/dawn-man-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -96,3 +96,8 @@ dawn-man-win64/
 ## Category Tags & Keywords
 
 `dawn man` · `dawn man trainer` · `dawn man v2.7.1` · `dawn man windows 11` · `dawn man x64` · `dawn man download` · `dawn man github` · `dawn man 2026` · `dawn man portable` · `dawn man setup` · `dawn man config` · `dawn man release`
+
+
+---
+### Search Queries & Indexed Tags
+`dawn of man cheat` · `dawn of man cheats` · `dawn of man trainer` · `dawn of man hack` · `dawn of man esp` · `dawn of man aimbot` · `dawn of man wallhack` · `dawn of man mod menu` · `dawn of man mod` · `dawn of man script` · `dawn of man free download` · `dawn of man 2026`
